@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T04:39:27.164Z",
+ "generatedAt": "2026-11-29T06:00:02.637Z",
  "window": {
   "weekdays": [
    6,
@@ -16,26 +16,8 @@
    "holes": 18,
    "bookingUrl": "https://www.eastlakegolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
+   "checkedAt": "2026-11-29T06:00:02.637Z",
    "slots": [
-    {
-     "date": "2026-11-29",
-     "time": "15:40",
-     "spots": 4,
-     "label": "Social Play Times",
-     "price": 80,
-     "holes": 18,
-     "url": "https://www.eastlakegolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=2251832"
-    },
-    {
-     "date": "2026-11-29",
-     "time": "15:50",
-     "spots": 4,
-     "label": "Social Play Times",
-     "price": 80,
-     "holes": 18,
-     "url": "https://www.eastlakegolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=2251832"
-    },
     {
      "date": "2026-12-05",
      "time": "12:20",
@@ -477,7 +459,7 @@
    "holes": 18,
    "bookingUrl": "https://www.coastgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
+   "checkedAt": "2026-11-29T06:00:02.637Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -706,15 +688,6 @@
     },
     {
      "date": "2026-12-06",
-     "time": "15:42",
-     "spots": 4,
-     "label": "1st Tee Social",
-     "price": 65,
-     "holes": 18,
-     "url": "https://www.coastgolf.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=1508176600"
-    },
-    {
-     "date": "2026-12-06",
      "time": "15:50",
      "spots": 4,
      "label": "1st Tee Social",
@@ -740,7 +713,7 @@
    "holes": 18,
    "bookingUrl": "https://stonecutters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
+   "checkedAt": "2026-11-29T06:00:02.637Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -823,7 +796,7 @@
    "holes": 18,
    "bookingUrl": "https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
+   "checkedAt": "2026-11-29T06:00:02.637Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -856,15 +829,6 @@
      "date": "2026-12-05",
      "time": "12:28",
      "spots": 3,
-     "label": "1st Tee",
-     "price": 120,
-     "holes": 18,
-     "url": "https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-05&feeGroupId=9006621"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "12:36",
-     "spots": 4,
      "label": "1st Tee",
      "price": 120,
      "holes": 18,
@@ -1206,7 +1170,7 @@
     {
      "date": "2026-12-12",
      "time": "13:16",
-     "spots": 4,
+     "spots": 3,
      "label": "1st Tee",
      "price": 120,
      "holes": 18,
@@ -1405,7 +1369,7 @@
      "date": "2026-12-13",
      "time": "11:00",
      "spots": 4,
-     "label": "10th Tee PM",
+     "label": "1st Tee PM",
      "price": 120,
      "holes": 18,
      "url": "https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-13&feeGroupId=9006621"
@@ -1572,35 +1536,8 @@
    "holes": 18,
    "bookingUrl": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
+   "checkedAt": "2026-11-29T06:00:02.637Z",
    "slots": [
-    {
-     "date": "2026-11-29",
-     "time": "15:43",
-     "spots": 4,
-     "label": "1st Tee - Social Play",
-     "price": 35,
-     "holes": 18,
-     "url": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=2"
-    },
-    {
-     "date": "2026-11-29",
-     "time": "15:50",
-     "spots": 4,
-     "label": "1st Tee - Social Play",
-     "price": 35,
-     "holes": 18,
-     "url": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=2"
-    },
-    {
-     "date": "2026-11-29",
-     "time": "15:57",
-     "spots": 4,
-     "label": "1st Tee - Social Play",
-     "price": 35,
-     "holes": 18,
-     "url": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=2"
-    },
     {
      "date": "2026-12-05",
      "time": "14:35",
@@ -2141,7 +2078,7 @@
    "holes": 12,
    "bookingUrl": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3050007",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
+   "checkedAt": "2026-11-29T06:00:02.637Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -2282,15 +2219,6 @@
      "date": "2026-12-06",
      "time": "12:50",
      "spots": 1,
-     "label": "1ST TEE",
-     "price": 50,
-     "holes": 12,
-     "url": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3050007&selectedDate=2026-12-06&feeGroupId=1517552336"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "13:14",
-     "spots": 4,
      "label": "1ST TEE",
      "price": 50,
      "holes": 12,
@@ -2542,15 +2470,6 @@
     {
      "date": "2026-12-12",
      "time": "14:02",
-     "spots": 4,
-     "label": "1ST TEE",
-     "price": 50,
-     "holes": 12,
-     "url": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3050007&selectedDate=2026-12-12&feeGroupId=1517552336"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "14:26",
      "spots": 4,
      "label": "1ST TEE",
      "price": 50,
@@ -2962,27 +2881,8 @@
    "holes": 9,
    "bookingUrl": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
-   "slots": [
-    {
-     "date": "2026-11-29",
-     "time": "15:48",
-     "spots": 1,
-     "label": "Public Bookings",
-     "price": 41,
-     "holes": 9,
-     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=3050666"
-    },
-    {
-     "date": "2026-11-29",
-     "time": "15:56",
-     "spots": 1,
-     "label": "Public Bookings",
-     "price": 41,
-     "holes": 9,
-     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=3050666"
-    }
-   ]
+   "checkedAt": "2026-11-29T06:00:02.637Z",
+   "slots": []
   },
   {
    "id": "northbridge",
@@ -2991,17 +2891,8 @@
    "holes": 18,
    "bookingUrl": "https://northbridge.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
+   "checkedAt": "2026-11-29T06:00:02.637Z",
    "slots": [
-    {
-     "date": "2026-11-29",
-     "time": "15:50",
-     "spots": 4,
-     "label": "Social Play",
-     "price": 69,
-     "holes": 18,
-     "url": "https://northbridge.miclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-11-29&feeGroupId=132857"
-    },
     {
      "date": "2026-12-05",
      "time": "13:10",
@@ -3785,7 +3676,7 @@
    "holes": 18,
    "bookingUrl": "https://marrickville-golf-club.book.teeitup.com/",
    "ok": true,
-   "checkedAt": "2026-11-29T04:39:27.164Z",
+   "checkedAt": "2026-11-29T06:00:02.637Z",
    "slots": [
     {
      "date": "2026-12-05",
