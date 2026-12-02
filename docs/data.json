@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T06:08:12.262Z",
+ "generatedAt": "2026-12-02T09:06:59.723Z",
  "window": {
   "weekdays": [
    6,
@@ -16,12 +16,12 @@
    "holes": 18,
    "bookingUrl": "https://www.eastlakegolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
+   "checkedAt": "2026-12-02T09:06:59.723Z",
    "slots": [
     {
      "date": "2026-12-05",
      "time": "11:40",
-     "spots": 4,
+     "spots": 3,
      "label": "Social Play Times",
      "price": 90,
      "holes": 18,
@@ -111,7 +111,7 @@
     {
      "date": "2026-12-06",
      "time": "11:40",
-     "spots": 4,
+     "spots": 1,
      "label": "Social Play Times",
      "price": 90,
      "holes": 18,
@@ -120,7 +120,7 @@
     {
      "date": "2026-12-06",
      "time": "11:50",
-     "spots": 4,
+     "spots": 1,
      "label": "Social Play Times",
      "price": 90,
      "holes": 18,
@@ -423,7 +423,7 @@
    "holes": 18,
    "bookingUrl": "https://www.coastgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
+   "checkedAt": "2026-12-02T09:06:59.723Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -437,7 +437,7 @@
     {
      "date": "2026-12-05",
      "time": "14:32",
-     "spots": 4,
+     "spots": 1,
      "label": "1st Tee Public",
      "price": 100,
      "holes": 18,
@@ -569,7 +569,7 @@
    "holes": 18,
    "bookingUrl": "https://stonecutters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
+   "checkedAt": "2026-12-02T09:06:59.723Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -652,7 +652,7 @@
    "holes": 18,
    "bookingUrl": "https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
+   "checkedAt": "2026-12-02T09:06:59.723Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -684,15 +684,6 @@
     {
      "date": "2026-12-05",
      "time": "13:24",
-     "spots": 1,
-     "label": "1st Tee",
-     "price": 120,
-     "holes": 18,
-     "url": "https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-05&feeGroupId=9006621"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "13:32",
      "spots": 1,
      "label": "1st Tee",
      "price": 120,
@@ -873,8 +864,8 @@
     {
      "date": "2026-12-06",
      "time": "12:30",
-     "spots": 2,
-     "label": "10th Tee PM",
+     "spots": 1,
+     "label": "1st Tee PM",
      "price": 120,
      "holes": 18,
      "url": "https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=9006621"
@@ -1311,7 +1302,7 @@
    "holes": 18,
    "bookingUrl": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
+   "checkedAt": "2026-12-02T09:06:59.723Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -1772,7 +1763,7 @@
    "holes": 12,
    "bookingUrl": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3050007",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
+   "checkedAt": "2026-12-02T09:06:59.723Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -2593,8 +2584,306 @@
    "holes": 9,
    "bookingUrl": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
-   "slots": []
+   "checkedAt": "2026-12-02T09:06:59.723Z",
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "06:30",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:40",
+     "spots": 1,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:48",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:56",
+     "spots": 3,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:04",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:12",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:20",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:28",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:36",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:44",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "12:52",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:00",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:08",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:16",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:24",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:32",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:40",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:48",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:56",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "14:04",
+     "spots": 2,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "14:12",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "14:20",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "14:36",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "14:44",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "14:52",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "15:00",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "15:08",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "15:16",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "15:24",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "15:32",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "15:40",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "15:48",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "15:56",
+     "spots": 4,
+     "label": "Public Bookings",
+     "price": 41,
+     "holes": 9,
+     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-06&feeGroupId=3050666"
+    }
+   ]
   },
   {
    "id": "northbridge",
@@ -2603,7 +2892,7 @@
    "holes": 18,
    "bookingUrl": "https://northbridge.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
+   "checkedAt": "2026-12-02T09:06:59.723Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -2644,7 +2933,7 @@
     {
      "date": "2026-12-05",
      "time": "14:30",
-     "spots": 4,
+     "spots": 2,
      "label": "Social Play",
      "price": 69,
      "holes": 18,
@@ -2707,7 +2996,7 @@
     {
      "date": "2026-12-05",
      "time": "15:40",
-     "spots": 4,
+     "spots": 2,
      "label": "Social Play",
      "price": 69,
      "holes": 18,
@@ -3307,7 +3596,7 @@
    "holes": 18,
    "bookingUrl": "https://marrickville-golf-club.book.teeitup.com/",
    "ok": true,
-   "checkedAt": "2026-12-02T06:08:12.262Z",
+   "checkedAt": "2026-12-02T09:06:59.723Z",
    "slots": [
     {
      "date": "2026-12-05",
@@ -3321,7 +3610,7 @@
     {
      "date": "2026-12-05",
      "time": "13:00",
-     "spots": 4,
+     "spots": 2,
      "label": "18 Holes",
      "price": 45,
      "holes": 18,
@@ -3407,15 +3696,6 @@
      "price": 45,
      "holes": 18,
      "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-05"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "11:10",
-     "spots": 2,
-     "label": "18 Holes",
-     "price": 45,
-     "holes": 18,
-     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-06"
     },
     {
      "date": "2026-12-06",
