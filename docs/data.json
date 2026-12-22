@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:55:18.736Z",
+ "generatedAt": "2026-12-22T20:47:18.474Z",
  "window": {
   "weekdays": [
    6,
@@ -15,7 +15,8 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://www.eastlakegolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
    "checkedAt": "2026-12-22T14:55:18.736Z",
    "slots": [
     {
@@ -827,7 +828,8 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://www.coastgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed (EAI_AGAIN)",
    "checkedAt": "2026-12-22T14:55:18.736Z",
    "slots": [
     {
@@ -1207,7 +1209,8 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://stonecutters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed (EAI_AGAIN)",
    "checkedAt": "2026-12-22T14:55:18.736Z",
    "slots": [
     {
@@ -1326,7 +1329,8 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
    "checkedAt": "2026-12-22T14:55:18.736Z",
    "slots": [
     {
@@ -2111,7 +2115,8 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
    "checkedAt": "2026-12-22T14:55:18.736Z",
    "slots": [
     {
@@ -2842,7 +2847,8 @@
    "tier": 2,
    "holes": 12,
    "bookingUrl": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3050007",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed (EAI_AGAIN)",
    "checkedAt": "2026-12-22T14:55:18.736Z",
    "slots": [
     {
@@ -4032,7 +4038,8 @@
    "tier": 2,
    "holes": 9,
    "bookingUrl": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
    "checkedAt": "2026-12-22T14:55:18.736Z",
    "slots": [
     {
@@ -4655,7 +4662,8 @@
    "tier": 2,
    "holes": 18,
    "bookingUrl": "https://northbridge.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": true,
+   "ok": false,
+   "error": "fetch failed (EAI_AGAIN)",
    "checkedAt": "2026-12-22T14:55:18.736Z",
    "slots": [
     {
@@ -5486,7 +5494,7 @@
    "holes": 18,
    "bookingUrl": "https://marrickville-golf-club.book.teeitup.com/",
    "ok": true,
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "checkedAt": "2026-12-22T20:47:18.474Z",
    "slots": [
     {
      "date": "2026-12-26",
