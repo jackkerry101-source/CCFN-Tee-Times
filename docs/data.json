@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T20:47:18.474Z",
+ "generatedAt": "2026-12-23T01:15:06.088Z",
  "window": {
   "weekdays": [
    6,
@@ -15,9 +15,8 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://www.eastlakegolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "ok": true,
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
      "date": "2026-12-26",
@@ -50,15 +49,6 @@
      "date": "2026-12-26",
      "time": "12:10",
      "spots": 1,
-     "label": "Social Play Times",
-     "price": 90,
-     "holes": 18,
-     "url": "https://www.eastlakegolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-26&feeGroupId=9270388"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "12:20",
-     "spots": 4,
      "label": "Social Play Times",
      "price": 90,
      "holes": 18,
@@ -828,19 +818,9 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://www.coastgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": false,
-   "error": "fetch failed (EAI_AGAIN)",
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "ok": true,
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
-    {
-     "date": "2026-12-26",
-     "time": "12:48",
-     "spots": 4,
-     "label": "1st Tee Public",
-     "price": 120,
-     "holes": 18,
-     "url": "https://www.coastgolf.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-26&feeGroupId=1508176600"
-    },
     {
      "date": "2026-12-26",
      "time": "12:56",
@@ -1050,17 +1030,8 @@
     },
     {
      "date": "2026-12-27",
-     "time": "13:50",
-     "spots": 4,
-     "label": "1st Tee Social",
-     "price": 120,
-     "holes": 18,
-     "url": "https://www.coastgolf.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-27&feeGroupId=1508176600"
-    },
-    {
-     "date": "2026-12-27",
      "time": "13:58",
-     "spots": 4,
+     "spots": 2,
      "label": "1st Tee Social",
      "price": 120,
      "holes": 18,
@@ -1209,9 +1180,8 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://stonecutters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": false,
-   "error": "fetch failed (EAI_AGAIN)",
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "ok": true,
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
      "date": "2026-12-26",
@@ -1306,7 +1276,7 @@
     {
      "date": "2026-12-27",
      "time": "14:22",
-     "spots": 1,
+     "spots": 2,
      "label": "1st Tee Social Play",
      "price": null,
      "holes": 18,
@@ -1329,9 +1299,8 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://www.twincreeksgolf.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "ok": true,
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
      "date": "2026-12-26",
@@ -1984,7 +1953,7 @@
     {
      "date": "2027-01-03",
      "time": "10:50",
-     "spots": 4,
+     "spots": 2,
      "label": "10th Tee PM",
      "price": 120,
      "holes": 18,
@@ -2115,31 +2084,12 @@
    "tier": 1,
    "holes": 18,
    "bookingUrl": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "ok": true,
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
      "date": "2026-12-26",
-     "time": "11:59",
-     "spots": 4,
-     "label": "1st Tee - Competition",
-     "price": 96,
-     "holes": 18,
-     "url": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-26&feeGroupId=2"
-    },
-    {
-     "date": "2026-12-26",
      "time": "12:06",
-     "spots": 4,
-     "label": "1st Tee - Competition",
-     "price": 96,
-     "holes": 18,
-     "url": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-26&feeGroupId=2"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "12:13",
      "spots": 4,
      "label": "1st Tee - Competition",
      "price": 96,
@@ -2411,15 +2361,6 @@
      "date": "2026-12-27",
      "time": "07:28",
      "spots": 1,
-     "label": "12th Tee - Social",
-     "price": 96,
-     "holes": 18,
-     "url": "https://bayviewgolfclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-27&feeGroupId=2"
-    },
-    {
-     "date": "2026-12-27",
-     "time": "07:35",
-     "spots": 4,
      "label": "12th Tee - Social",
      "price": 96,
      "holes": 18,
@@ -2847,23 +2788,13 @@
    "tier": 2,
    "holes": 12,
    "bookingUrl": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3050007",
-   "ok": false,
-   "error": "fetch failed (EAI_AGAIN)",
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "ok": true,
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
      "date": "2026-12-26",
      "time": "11:14",
      "spots": 1,
-     "label": "1ST TEE",
-     "price": 50,
-     "holes": 12,
-     "url": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3050007&selectedDate=2026-12-26&feeGroupId=1517552338"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "11:22",
-     "spots": 2,
      "label": "1ST TEE",
      "price": 50,
      "holes": 12,
@@ -2944,15 +2875,6 @@
     {
      "date": "2026-12-26",
      "time": "12:42",
-     "spots": 4,
-     "label": "1ST TEE",
-     "price": 50,
-     "holes": 12,
-     "url": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3050007&selectedDate=2026-12-26&feeGroupId=1517552338"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "12:50",
      "spots": 4,
      "label": "1ST TEE",
      "price": 50,
@@ -3177,8 +3099,8 @@
     },
     {
      "date": "2026-12-27",
-     "time": "11:54",
-     "spots": 4,
+     "time": "06:34",
+     "spots": 1,
      "label": "1ST TEE",
      "price": 50,
      "holes": 12,
@@ -4038,14 +3960,13 @@
    "tier": 2,
    "holes": 9,
    "bookingUrl": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": false,
-   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "ok": true,
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
      "date": "2026-12-26",
      "time": "06:30",
-     "spots": 4,
+     "spots": 3,
      "label": "Public Play",
      "price": 41,
      "holes": 9,
@@ -4100,15 +4021,6 @@
      "date": "2026-12-26",
      "time": "07:26",
      "spots": 2,
-     "label": "Public Play",
-     "price": 41,
-     "holes": 9,
-     "url": "https://www.woollahragolfclub.com/guests/bookings/ViewPublicTimesheet.msp?bookingResourceId=3000000&selectedDate=2026-12-26&feeGroupId=3050666"
-    },
-    {
-     "date": "2026-12-26",
-     "time": "07:34",
-     "spots": 1,
      "label": "Public Play",
      "price": 41,
      "holes": 9,
@@ -4198,7 +4110,7 @@
     {
      "date": "2026-12-26",
      "time": "09:02",
-     "spots": 4,
+     "spots": 2,
      "label": "Public Play",
      "price": 41,
      "holes": 9,
@@ -4662,9 +4574,8 @@
    "tier": 2,
    "holes": 18,
    "bookingUrl": "https://northbridge.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
-   "ok": false,
-   "error": "fetch failed (EAI_AGAIN)",
-   "checkedAt": "2026-12-22T14:55:18.736Z",
+   "ok": true,
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
      "date": "2026-12-26",
@@ -5494,7 +5405,7 @@
    "holes": 18,
    "bookingUrl": "https://marrickville-golf-club.book.teeitup.com/",
    "ok": true,
-   "checkedAt": "2026-12-22T20:47:18.474Z",
+   "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
      "date": "2026-12-26",
@@ -5606,6 +5517,15 @@
     },
     {
      "date": "2026-12-26",
+     "time": "13:00",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
      "time": "13:10",
      "spots": 4,
      "label": "18 Holes",
@@ -5624,12 +5544,129 @@
     },
     {
      "date": "2026-12-26",
+     "time": "13:30",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "13:40",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
      "time": "13:50",
      "spots": 4,
      "label": "18 Holes",
      "price": 40,
      "holes": 18,
      "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "14:00",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "14:10",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "14:20",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "14:30",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "14:40",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-26",
+     "time": "14:50",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 40,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-26"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "10:20",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 45,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-27"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "10:30",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 45,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-27"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "10:40",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 45,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-27"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "10:50",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 45,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-27"
+    },
+    {
+     "date": "2026-12-27",
+     "time": "11:00",
+     "spots": 4,
+     "label": "18 Holes",
+     "price": 45,
+     "holes": 18,
+     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-27"
     },
     {
      "date": "2026-12-27",
@@ -5705,15 +5742,6 @@
     },
     {
      "date": "2026-12-27",
-     "time": "12:30",
-     "spots": 4,
-     "label": "18 Holes",
-     "price": 45,
-     "holes": 18,
-     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-27"
-    },
-    {
-     "date": "2026-12-27",
      "time": "12:40",
      "spots": 4,
      "label": "18 Holes",
@@ -5779,15 +5807,6 @@
      "date": "2026-12-27",
      "time": "14:28",
      "spots": 2,
-     "label": "18 Holes",
-     "price": 45,
-     "holes": 18,
-     "url": "https://marrickville-golf-club.book.teeitup.com/?course=16264&date=2026-12-27"
-    },
-    {
-     "date": "2026-12-27",
-     "time": "14:35",
-     "spots": 4,
      "label": "18 Holes",
      "price": 45,
      "holes": 18,
