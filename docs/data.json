@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T07:47:37.776Z",
+ "generatedAt": "2026-12-23T15:42:15.401Z",
  "window": {
   "weekdays": [
    6,
@@ -2794,7 +2794,7 @@
    "holes": 12,
    "bookingUrl": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3050007",
    "ok": false,
-   "error": "fetch failed (EAI_AGAIN)",
+   "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
    "checkedAt": "2026-12-23T01:15:06.088Z",
    "slots": [
     {
@@ -5413,7 +5413,7 @@
    "holes": 18,
    "bookingUrl": "https://marrickville-golf-club.book.teeitup.com/",
    "ok": true,
-   "checkedAt": "2026-12-23T07:47:37.776Z",
+   "checkedAt": "2026-12-23T15:42:15.401Z",
    "slots": [
     {
      "date": "2026-12-26",
