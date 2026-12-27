@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T02:49:37.503Z",
+ "generatedAt": "2026-12-27T10:04:08.551Z",
  "window": {
   "weekdays": [
    6,
@@ -3423,12 +3423,12 @@
    "holes": 18,
    "bookingUrl": "https://marrickville-golf-club.book.teeitup.com/",
    "ok": true,
-   "checkedAt": "2026-12-27T02:49:37.503Z",
+   "checkedAt": "2026-12-27T10:04:08.551Z",
    "slots": [
     {
      "date": "2027-01-02",
      "time": "11:00",
-     "spots": 4,
+     "spots": 2,
      "label": "18 Holes",
      "price": 45,
      "holes": 18,
