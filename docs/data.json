@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:17:34.926Z",
+ "generatedAt": "2026-12-30T08:32:01.065Z",
  "window": {
   "weekdays": [
    6,
@@ -408,7 +408,7 @@
    "holes": 18,
    "bookingUrl": "https://stonecutters.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-30T01:17:34.926Z",
+   "checkedAt": "2026-12-30T08:32:01.065Z",
    "slots": []
   },
   {
@@ -991,7 +991,7 @@
    "holes": 12,
    "bookingUrl": "https://moorepark.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3050007",
    "ok": true,
-   "checkedAt": "2026-12-30T01:17:34.926Z",
+   "checkedAt": "2026-12-30T08:32:01.065Z",
    "slots": []
   },
   {
@@ -1012,7 +1012,7 @@
    "holes": 18,
    "bookingUrl": "https://northbridge.miclub.com.au/guests/bookings/ViewPublicCalendar.msp?bookingResourceId=3000000",
    "ok": true,
-   "checkedAt": "2026-12-30T01:17:34.926Z",
+   "checkedAt": "2026-12-30T08:32:01.065Z",
    "slots": []
   },
   {
@@ -1022,7 +1022,7 @@
    "holes": 18,
    "bookingUrl": "https://marrickville-golf-club.book.teeitup.com/",
    "ok": true,
-   "checkedAt": "2026-12-30T01:17:34.926Z",
+   "checkedAt": "2026-12-30T08:32:01.065Z",
    "slots": [
     {
      "date": "2027-01-02",
@@ -1081,7 +1081,7 @@
     {
      "date": "2027-01-02",
      "time": "12:00",
-     "spots": 4,
+     "spots": 2,
      "label": "18 Holes",
      "price": 45,
      "holes": 18,
@@ -1432,7 +1432,7 @@
     {
      "date": "2027-01-03",
      "time": "14:28",
-     "spots": 4,
+     "spots": 2,
      "label": "18 Holes",
      "price": 45,
      "holes": 18,
@@ -1900,7 +1900,7 @@
     {
      "date": "2027-01-10",
      "time": "14:28",
-     "spots": 4,
+     "spots": 2,
      "label": "18 Holes",
      "price": 45,
      "holes": 18,
